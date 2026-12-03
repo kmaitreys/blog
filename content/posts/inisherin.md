@@ -9,8 +9,6 @@ comments: true
 
 this got a bit too topical.
 
-![let's call it quits](/images/post_pics/inisherin/k8azyHZ8T7bQeUh9GPnSfc5zA6.jpg)
-
 it's not the best feeling when you realise you have been in the shoes of the both
 asshole protagonists. i have been the one who abruptly ended friendships, and
 i've been on the end of continuously nagging someone that they told me to fuck off.

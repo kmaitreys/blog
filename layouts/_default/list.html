@@ -1,0 +1,31 @@
+{{ define "main" }}
+<article id="main">
+  {{ partial "home-feature.html" . }}
+  <div class="home-index">
+    {{ partial "nav.html" . }}
+    <section class="list-page">
+      <ul>
+        {{ range .Pages.GroupByDate "2006" }}
+          <li class="year">{{ .Key }} ({{ len .Pages }})
+            <ul>
+              {{ range .Pages.GroupByDate "January" }}
+                <li>{{ .Key }}
+                  <ul>
+                    {{ range .Pages }}
+                      <li>
+                        <span class="list-date">{{ .Date.Format "Jan 2" }} &middot;</span>
+                        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+                      </li>
+                    {{ end }}
+                  </ul>
+                </li>
+              {{ end }}
+            </ul>
+          </li>
+        {{ end }}
+      </ul>
+    </section>
+    {{ partial "footer.html" . }}
+  </div>
+</article>
+{{ end }}

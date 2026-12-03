@@ -1,0 +1,266 @@
+{
+  "version": 1,
+  "home": "letterpress",
+  "posts": {
+    "damn-fine-coffee": {
+      "source": "static/images/post_pics/damn-fine-coffee/lynch.png",
+      "alt": "The David Lynch image accompanying the essay.",
+      "effect": "posterize",
+      "palette": "Ochre",
+      "seed": 1102535217,
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "image": "covers/damn-fine-coffee-256982c41dab.webp"
+    },
+    "aijuly": {
+      "image": "covers/aijuly-32c3e55fa1b2.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 2008124764
+    },
+    "death": {
+      "image": "covers/death-50cadfbfb33b.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Mulberry",
+      "colors": [
+        "#42202c",
+        "#a95465",
+        "#f7e4d2"
+      ],
+      "seed": 1301328032
+    },
+    "elders": {
+      "image": "covers/elders-1df0c404055a.webp",
+      "source": "",
+      "alt": "",
+      "effect": "posterize",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 1621493868
+    },
+    "everything": {
+      "image": "covers/everything-fa77cf2930f2.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Mulberry",
+      "colors": [
+        "#42202c",
+        "#a95465",
+        "#f7e4d2"
+      ],
+      "seed": 1761427445
+    },
+    "fateh": {
+      "image": "covers/fateh-0a327e5c9b91.webp",
+      "source": "",
+      "alt": "",
+      "effect": "stipple",
+      "palette": "Moss",
+      "colors": [
+        "#303b20",
+        "#7b9350",
+        "#f1edcf"
+      ],
+      "seed": 2971231632
+    },
+    "firstprinciples": {
+      "image": "covers/firstprinciples-befba56695bf.webp",
+      "source": "",
+      "alt": "",
+      "effect": "halftone",
+      "palette": "Slate blue",
+      "colors": [
+        "#242e50",
+        "#627da8",
+        "#e6edf7"
+      ],
+      "seed": 3839419074
+    },
+    "goat": {
+      "image": "covers/goat-4ae4911d9452.webp",
+      "source": "static/images/post_pics/goat/goat.jpg",
+      "alt": "The post’s colorized photograph from around 2003.",
+      "effect": "lines",
+      "palette": "Sea glass",
+      "colors": [
+        "#15383b",
+        "#5a998a",
+        "#eee7c8"
+      ],
+      "seed": 3999173242
+    },
+    "hurt": {
+      "source": "static/images/post_pics/hurt/Great_Indian_bustard.jpg",
+      "alt": "A great Indian bustard.",
+      "effect": "edges",
+      "palette": "Ochre",
+      "seed": 1491207956,
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "image": "covers/hurt-5d4a1ec68b58.webp"
+    },
+    "inisherin": {
+      "source": "static/images/post_pics/inisherin/k8azyHZ8T7bQeUh9GPnSfc5zA6.jpg",
+      "alt": "Colm and Pádraic stand apart on a beach, with a dog between them.",
+      "effect": "crosshatch",
+      "palette": "Sea glass",
+      "seed": 2771801036,
+      "colors": [
+        "#15383b",
+        "#5a998a",
+        "#eee7c8"
+      ],
+      "image": "covers/inisherin-d1bc1de4d644.webp"
+    },
+    "joltfromthepast": {
+      "image": "covers/joltfromthepast-864cb7173f67.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Moss",
+      "colors": [
+        "#303b20",
+        "#7b9350",
+        "#f1edcf"
+      ],
+      "seed": 507584571
+    },
+    "orb": {
+      "image": "covers/orb-5fefc6364c9e.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Heather",
+      "colors": [
+        "#322149",
+        "#8264a7",
+        "#f0e2f6"
+      ],
+      "seed": 1192891405
+    },
+    "palacesandlakes": {
+      "image": "covers/palacesandlakes-59c39fe4cde2.webp",
+      "source": "",
+      "alt": "",
+      "effect": "halftone",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 1920741329
+    },
+    "rprocsproc": {
+      "image": "covers/rprocsproc-4fb9fb5e562d.webp",
+      "source": "",
+      "alt": "",
+      "effect": "posterize",
+      "palette": "Moss",
+      "colors": [
+        "#303b20",
+        "#7b9350",
+        "#f1edcf"
+      ],
+      "seed": 160321002
+    },
+    "sinsoffathers": {
+      "image": "covers/sinsoffathers-c7ec4b2f0bf4.webp",
+      "source": "",
+      "alt": "",
+      "effect": "halftone",
+      "palette": "Slate blue",
+      "colors": [
+        "#242e50",
+        "#627da8",
+        "#e6edf7"
+      ],
+      "seed": 2333352597
+    },
+    "twotowers": {
+      "image": "covers/twotowers-4167e35ab1d3.webp",
+      "source": "",
+      "alt": "",
+      "effect": "halftone",
+      "palette": "Sea glass",
+      "colors": [
+        "#15383b",
+        "#5a998a",
+        "#eee7c8"
+      ],
+      "seed": 1866638806
+    },
+    "urbanhell": {
+      "image": "covers/urbanhell-d7511e062ee4.webp",
+      "source": "",
+      "alt": "",
+      "effect": "bayer",
+      "palette": "Slate blue",
+      "colors": [
+        "#242e50",
+        "#627da8",
+        "#e6edf7"
+      ],
+      "seed": 2853400083
+    },
+    "vanityaffair": {
+      "image": "covers/vanityaffair-9eb2619cc576.webp",
+      "source": "",
+      "alt": "",
+      "effect": "halftone",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 4101764437
+    },
+    "witch": {
+      "image": "covers/witch-d35c7eb2a77e.webp",
+      "source": "",
+      "alt": "",
+      "effect": "lines",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 3235619784
+    },
+    "write": {
+      "image": "covers/write-502505f9b16e.webp",
+      "source": "",
+      "alt": "",
+      "effect": "posterize",
+      "palette": "Ochre",
+      "colors": [
+        "#442c16",
+        "#ae7541",
+        "#f8e8c8"
+      ],
+      "seed": 567883184
+    }
+  }
+}

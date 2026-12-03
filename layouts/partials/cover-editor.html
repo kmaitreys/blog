@@ -1,0 +1,38 @@
+{{ $cover := .cover }}
+{{ $source := "" }}
+{{ with $cover.source }}
+  {{ if hasPrefix . "assets/" }}
+    {{ with resources.Get (strings.TrimPrefix "assets/" .) }}
+      {{ $source = .RelPermalink }}
+    {{ end }}
+  {{ else }}
+    {{ $source = relURL (strings.TrimPrefix "static/" .) }}
+  {{ end }}
+{{ end }}
+<details class="cover-editor" hidden
+  data-key="{{ .key }}"
+  data-post="{{ .page.File.Path }}"
+  data-seed="{{ sha256 .page.File.Path }}"
+  data-recipe="{{ $cover | jsonify }}"
+  data-source="{{ $source }}">
+  <summary>Edit cover locally</summary>
+  <div class="cover-editor-controls">
+    <label>Treatment <select name="effect"></select></label>
+    <label>Palette <select name="palette"></select></label>
+    <label>Shadows <input name="ink" type="color"></label>
+    <label>Midtones <input name="midtone" type="color"></label>
+    <label>Highlights <input name="paper" type="color"></label>
+    <label>
+      Variation <span class="cover-variation-value" aria-hidden="true">1 / 32</span>
+      <input name="variation" type="range" min="1" max="32" value="1">
+    </label>
+    <label>Replace source image <input name="file" type="file" accept="image/*"></label>
+    <label>Image description <input name="alt" type="text" value="{{ $cover.alt }}"></label>
+    <button type="button" data-action="abstract">Use abstract art</button>
+    <button type="button" data-action="connect" disabled>Connect blog folder</button>
+    <button type="button" data-action="save">Keep for publishing</button>
+  </div>
+  <span role="status"></span>
+</details>
+{{ $script := resources.Get "js/cover-preview.js" | js.Build | fingerprint }}
+<script async src="{{ $script.RelPermalink }}"></script>

@@ -1,0 +1,32 @@
+{{ define "main" }}
+<article id="main" class="home-page">
+  {{ partial "home-feature.html" . }}
+  <div class="home-index">
+    {{ partial "nav.html" . }}
+    {{ with .Content }}
+      <section>{{ . }}</section>
+    {{ end }}
+    <section class="page-list">
+      {{ $dated := where .Site.RegularPages "Params.date" "!=" nil }}
+      {{ $posts := where $dated "Draft" false }}
+      {{ range (.Paginate $posts).Pages }}
+        <h2 class="content-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{ if .Description }}
+          <p>{{ .Description }}</p>
+        {{ else if .Site.Params.showSummary }}
+          <p>{{ truncate 140 .Summary }}</p>
+        {{ end }}
+      {{ end }}
+    </section>
+    {{ with .Paginator }}
+      {{ if gt .TotalPages 1 }}
+        <hr>
+        <span class="previous-page">{{ with .Prev }}<a class="link-reverse" href="{{ .URL | relLangURL }}">«</a>{{ end }}</span>
+        <span class="pagination-indicator">{{ .PageNumber }} / {{ .TotalPages }}</span>
+        <span class="next-page">{{ with .Next }}<a class="link-reverse" href="{{ .URL | relLangURL }}">»</a>{{ end }}</span>
+      {{ end }}
+    {{ end }}
+    {{ partial "footer.html" . }}
+  </div>
+</article>
+{{ end }}

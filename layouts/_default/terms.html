@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article id="main">
+  {{ partial "home-feature.html" . }}
+  <div class="home-index">
+    {{ partial "nav.html" . }}
+    {{ partial "tag-counts.html" (dict "title" "By Frequency" "terms" .Data.Terms.ByCount) }}
+    {{ partial "tag-counts.html" (dict "title" "Alphabetically" "terms" .Data.Terms.Alphabetical) }}
+    {{ partial "footer.html" . }}
+  </div>
+</article>
+{{ end }}

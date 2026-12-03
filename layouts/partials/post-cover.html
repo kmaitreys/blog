@@ -1,0 +1,14 @@
+<header class="post-cover">
+  <div class="post-cover-image">
+    {{ with .cover }}
+      {{ with resources.Get .image }}
+        <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $.cover.alt }}" fetchpriority="high">
+      {{ else }}
+        {{ errorf "Missing generated cover %q for %s" .image $.page.File.Path }}
+      {{ end }}
+    {{ end }}
+  </div>
+  <div class="post-cover-title">
+    {{ partial "content.header.html" .page }}
+  </div>
+</header>

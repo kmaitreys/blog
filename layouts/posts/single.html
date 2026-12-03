@@ -1,0 +1,23 @@
+{{ define "main" }}
+{{ $local := eq hugo.Environment "development" }}
+{{ $key := .File.ContentBaseName | urlize }}
+{{ $cover := index (.Site.Data.covers.posts | default dict) $key | default dict }}
+{{ if and (not $local) (not $cover) }}
+  {{ errorf "Save a cover for %s using the local cover editor before publishing" .File.Path }}
+{{ end }}
+{{ $context := dict "page" . "cover" $cover "key" $key }}
+<article id="main" class="post-with-cover" data-effect="{{ $cover.effect }}"
+  data-palette="{{ $cover.palette }}"
+  {{ with $cover.colors }}style="{{ printf "--cover-ink:%s;--cover-midtone:%s;--cover-paper:%s" (index . 0) (index . 1) (index . 2) | safeCSS }}"{{ end }}>
+  {{ partial "post-cover.html" $context }}
+  <div class="post-cover-body">
+  {{ if $local }}
+    {{ partial "cover-editor.html" $context }}
+  {{ end }}
+  {{ partial "toc.html" . }}
+  <section>{{ .Content }}</section>
+  <section>{{ partial "footer.html" . }}</section>
+  <section>{{ partial "nav.html" . }}</section>
+  </div>
+</article>
+{{ end }}

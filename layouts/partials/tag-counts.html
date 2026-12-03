@@ -1,0 +1,13 @@
+<section>
+  <h2>{{ .title }}</h2>
+  <table class="pure-table pure-table-horizontal pure-table-striped">
+    <thead>
+      <tr><th>Term</th><th>Count</th></tr>
+    </thead>
+    <tbody>
+      {{ range .terms }}
+        <tr><td><a href="{{ .Page.RelPermalink }}">{{ .Name }}</a></td><td>{{ .Count }}</td></tr>
+      {{ end }}
+    </tbody>
+  </table>
+</section>
