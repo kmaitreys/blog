@@ -9,44 +9,23 @@ article:has(> .home-feature) {
 }
 
 .home-feature {
+    --letterpress-paper: 236 225 245;
+    --letterpress-ink: 96 61 137;
     position: relative;
     display: grid;
     align-items: end;
     isolation: isolate;
     min-height: clamp(20rem, 49vw, 36rem);
     overflow: hidden;
-    color: #efebf8;
-    background: #16142b;
+    color: #2b1a45;
+    background: rgb(var(--letterpress-paper));
 }
 
 .archive-feature {
     min-height: clamp(15rem, 33vw, 24rem);
 }
 
-.home-art {
-    position: absolute;
-    z-index: -1;
-    display: none;
-    pointer-events: none;
-}
-
-[data-design="harmonograph"] .home-harmonograph {
-    inset: 0 -3% 0 auto;
-    display: block;
-    width: min(92%, 76rem);
-    height: 100%;
-    object-fit: contain;
-    object-position: 100% 50%;
-}
-
-.home-feature[data-design="letterpress"] {
-    --letterpress-paper: 236 225 245;
-    --letterpress-ink: 96 61 137;
-    color: #2b1a45;
-    background: rgb(var(--letterpress-paper));
-}
-
-.home-feature[data-design="letterpress"]::after {
+.home-feature::after {
     position: absolute;
     z-index: -1;
     inset: 0;
@@ -55,9 +34,11 @@ article:has(> .home-feature) {
                 linear-gradient(0deg, rgb(var(--letterpress-paper) / 95%), transparent 44%);
 }
 
-[data-design="letterpress"] .home-letterpress {
+.home-letterpress {
+    position: absolute;
     inset: 0;
-    display: block;
+    z-index: -1;
+    pointer-events: none;
     color: rgb(var(--letterpress-ink));
     line-height: 0.7;
     font-size: clamp(24rem, 59vw, 74rem);
@@ -79,19 +60,6 @@ article:has(> .home-feature) {
     color: transparent;
     transform: translate(0.11em, -0.045em);
     -webkit-text-stroke: 1px rgb(var(--letterpress-ink) / 52%);
-}
-
-.home-feature[data-design="night-sky"] {
-    color: #e9f1f9;
-    background: radial-gradient(ellipse at 82% 95%, #294b67, #142737 48%, #080e19 83%);
-}
-
-[data-design="night-sky"] .home-night-sky {
-    inset: 0;
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
 }
 
 .home-masthead,
@@ -118,34 +86,17 @@ article:has(> .home-feature) {
     margin-bottom: 0;
 }
 
-.home-design-switch {
-    margin-top: 1.25rem;
-    font-size: 1.1rem;
-}
-
-.home-design-switch button {
-    margin-right: 0.75rem;
-    font: inherit;
-}
-
 @media screen and (max-width: 760px) {
     .home-masthead,
     .home-index {
         padding-inline: 5%;
     }
 
-    [data-design="harmonograph"] .home-harmonograph {
-        inset: -16% -9% auto auto;
-        width: 95%;
-        height: 100%;
-        object-position: right top;
-    }
-
-    [data-design="letterpress"] .home-letterpress {
+    .home-letterpress {
         inset: -5% -18% 7% 3%;
     }
 
-    .home-feature[data-design="letterpress"]::after {
+    .home-feature::after {
         background: linear-gradient(0deg, rgb(var(--letterpress-paper)) 2%, rgb(var(--letterpress-paper) / 94%) 27%, transparent 70%),
                     linear-gradient(90deg, rgb(var(--letterpress-paper) / 82%), transparent 70%);
     }

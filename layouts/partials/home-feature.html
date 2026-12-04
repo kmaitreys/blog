@@ -1,18 +1,8 @@
-{{ $local := and .IsHome (eq hugo.Environment "development") }}
-{{ $active := hugo.Data.covers.home | default "harmonograph" }}
 <link rel="stylesheet" href="{{ (resources.Get "home/home-feature.css" | fingerprint).RelPermalink }}">
-<header class="home-feature{{ if not .IsHome }} archive-feature{{ end }}" data-design="{{ $active }}">
-  {{ if or $local (eq $active "harmonograph") }}
-    <img class="home-art home-harmonograph" src="{{ (resources.Get "home/harmonograph.svg").RelPermalink }}" alt="">
-  {{ end }}
-  {{ if or $local (eq $active "letterpress") }}
-    <div class="home-art home-letterpress" aria-hidden="true">
-      <span>f</span>
-    </div>
-  {{ end }}
-  {{ if or $local (eq $active "night-sky") }}
-    <img class="home-art home-night-sky" src="{{ (resources.Get "home/night-sky.svg").RelPermalink }}" alt="">
-  {{ end }}
+<header class="home-feature{{ if not .IsHome }} archive-feature{{ end }}">
+  <div class="home-letterpress" aria-hidden="true">
+    <span>f</span>
+  </div>
   <div class="home-masthead">
     {{ if .IsHome }}
       <h1>{{ .Site.Title }}</h1>
@@ -22,10 +12,3 @@
     {{ end }}
   </div>
 </header>
-{{ if $local }}
-  <div class="home-design-switch home-index" hidden>
-    <button type="button">Next homepage design</button>
-    <span role="status"></span>
-  </div>
-  <script async src="{{ (resources.Get "js/home-preview.js" | fingerprint).RelPermalink }}"></script>
-{{ end }}
