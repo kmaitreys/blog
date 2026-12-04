@@ -1,5 +1,5 @@
 {{ $local := and .IsHome (eq hugo.Environment "development") }}
-{{ $active := .Site.Data.covers.home | default "harmonograph" }}
+{{ $active := hugo.Data.covers.home | default "harmonograph" }}
 <link rel="stylesheet" href="{{ (resources.Get "home/home-feature.css" | fingerprint).RelPermalink }}">
 <header class="home-feature{{ if not .IsHome }} archive-feature{{ end }}" data-design="{{ $active }}">
   {{ if or $local (eq $active "harmonograph") }}

@@ -1,3 +1,7 @@
+@use "sass:color";
+
+$ht-code-bgcolor: #282a36;
+
 /* Dracula Theme v1.2.5
 *
 * https://github.com/zenorocha/dracula-theme
@@ -13,7 +17,7 @@
 */
 
 .highlight .lnt { color: #6272a4 } /* line number */
-.highlight .hl { background-color: scale-color($ht-code-bgcolor, $lightness: 32%, $saturation: -40%) }
+.highlight .hl { background-color: color.scale($ht-code-bgcolor, $lightness: 32%, $saturation: -40%) }
 .highlight  { background: $ht-code-bgcolor; color: #f8f8f2 }
 .highlight .c { color: #6272a4 } /* Comment */
 .highlight .err { color: #f8f8f2 } /* Error */

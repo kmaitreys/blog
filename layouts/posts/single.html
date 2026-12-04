@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $local := eq hugo.Environment "development" }}
 {{ $key := .File.ContentBaseName | urlize }}
-{{ $cover := index (.Site.Data.covers.posts | default dict) $key | default dict }}
+{{ $cover := index (hugo.Data.covers.posts | default dict) $key | default dict }}
 {{ if and (not $local) (not $cover) }}
   {{ errorf "Save a cover for %s using the local cover editor before publishing" .File.Path }}
 {{ end }}

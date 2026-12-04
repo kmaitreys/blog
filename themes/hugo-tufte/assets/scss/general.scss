@@ -260,7 +260,7 @@ mjx-container[jax="CHTML"][display="true"],
 /* reduce zh & ja font-size to match en */
 
 p:lang(zh), span:lang(zh),
-p:lang(ja), span:lang(ja), {
+p:lang(ja), span:lang(ja) {
     font-size: 1.2rem;
 }
 
