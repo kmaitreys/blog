@@ -260,6 +260,19 @@
         "#f8e8c8"
       ],
       "seed": 567883184
+    },
+    "digger": {
+      "source": "assets/cover-sources/digger-2a3bfda3bbe6.png",
+      "alt": "",
+      "effect": "posterize",
+      "palette": "Custom",
+      "seed": 1015756865,
+      "colors": [
+        "#000000",
+        "#955050",
+        "#eae8dc"
+      ],
+      "image": "covers/digger-e18eeffa0cc8.webp"
     }
   }
 }
